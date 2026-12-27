@@ -12,8 +12,8 @@ version = projectVersion
 
 tasks.wrapper {
 	distributionType = Wrapper.DistributionType.ALL
-	gradleVersion = "8.6"
-	distributionSha256Sum= "85719317abd2112f021d4f41f09ec370534ba288432065f4b477b6a3b652910d"
+	gradleVersion = "8.14.9"
+	distributionSha256Sum= "03b5f470430443797780e50294008d7fc61d4a289ae77ef22b1304751da12d14"
 }
 
 configurations {
